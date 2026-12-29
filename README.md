@@ -2,9 +2,13 @@
 
 > Repository description
 
-This repository contains the analysis script for the manuscript  
-"Organ-specific and conserved regulatory logic orchestrates gene expression in the embryonic mesothelium" (Dang et al, 2025)
-For more information, visit: https://quangminhdang.org/mesothelium
+This repository contains the analysis scripts for the paper  
+"Organ-Specific and Conserved Regulatory Logic Orchestrates Gene Expression in the Embryonic Mesothelium" (Dang et al., *Advanced Science*, 2026, [doi:10.1002/advs.202517640](https://doi.org/10.1002/advs.202517640)).
+
+- **Explore the data:** https://quangminhdang.org/mesothelium
+- **Predicted target genes of each regulator, with tables to download:** [MAF](https://quangminhdang.org/mesothelium/maf), [TBX20](https://quangminhdang.org/mesothelium/tbx20) and eight others
+- **Read the paper:** [abstract, figures and PDF](https://quangminhdang.org/papers/dang-2026-mesothelium)
+
 ---
 
 ## Repository Map

@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper below."
+title: "Inference of regulatory logic in the embryonic mesothelium"
+type: software
+url: "https://quangminhdang.org/mesothelium"
+repository-code: "https://github.com/loganminhdang/Mesothelium_paper_2025"
+authors:
+  - family-names: "Dang"
+    given-names: "Quang Minh"
+    orcid: "https://orcid.org/0009-0000-7083-8560"
+preferred-citation:
+  type: article
+  title: "Organ-Specific and Conserved Regulatory Logic Orchestrates Gene Expression in the Embryonic Mesothelium"
+  doi: "10.1002/advs.202517640"
+  year: 2026
+  journal: "Advanced Science"
+  volume: 13
+  issue: 34
+  start: "e17640"
+  authors:
+    - family-names: "Dang"
+      given-names: "Quang Minh"
+      orcid: "https://orcid.org/0009-0000-7083-8560"
+    - family-names: "Smart"
+      given-names: "Nicola"
+    - family-names: "Redpath"
+      given-names: "Andia Nicole"
+    - family-names: "Vieira"
+      given-names: "Joaquim Miguel"
