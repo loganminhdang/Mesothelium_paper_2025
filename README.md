@@ -4,7 +4,7 @@
 
 This repository contains the analysis script for the manuscript  
 "Organ-specific and conserved regulatory logic orchestrates gene expression in the embryonic mesothelium" (Dang et al, 2025)
-
+For more information, visit: https://quangminhdang.org/mesothelium
 ---
 
 ## Repository Map
